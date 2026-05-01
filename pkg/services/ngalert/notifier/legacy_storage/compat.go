@@ -33,6 +33,7 @@ func IntegrationToPostableGrafanaReceiver(integration *models.Integration) (*api
 		UID:                   integration.UID,
 		Name:                  integration.Name,
 		Type:                  string(integration.Config.Type()),
+		Version:               string(integration.Config.Version),
 		DisableResolveMessage: integration.DisableResolveMessage,
 		SecureSettings:        maps.Clone(integration.SecureSettings),
 	}
